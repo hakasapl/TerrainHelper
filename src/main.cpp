@@ -88,7 +88,7 @@ void MessageHandler(SKSE::MessagingInterface::Message* a_msg) {
 }
 
 extern "C" DLLEXPORT bool SKSEAPI SKSEPlugin_Load(const SKSE::LoadInterface* skse) {
-    SKSE::Init(skse);
+    SKSE::Init(skse, false);
     SetupLog();
 
     if (!THUtil::IsENBLoaded()) {
